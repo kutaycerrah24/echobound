@@ -2,6 +2,8 @@
 
 **Survive the siege. Master your echoes. Build your own unstoppable hero.**
 
+[![Play Echobound III](https://img.shields.io/badge/PLAY%20NOW-ECHOBOUND%20III-7C4DBD?style=for-the-badge)](https://kutaycerrah24.github.io/echobound/)
+
 An experimental, single-file, pixel-art arena roguelike built with vanilla HTML, CSS and JavaScript. No game engine, installation, build step or external runtime dependencies are required.
 
 ## Why I built this project
@@ -31,7 +33,7 @@ This repository documents the experiment and the current playable result, not a 
 ## Play
 
 - **Offline:** Download [`index.html`](./index.html) and open it directly in an updated browser.
-- **Online:** This repository is designed for GitHub Pages at `https://kutaycerrah24.github.io/echobound/`. This is the intended short URL after the repository is renamed to `echobound` and GitHub Pages is enabled. Until then, download the HTML file to play.
+- **Online:** [Play Echobound III on GitHub Pages](https://kutaycerrah24.github.io/echobound/). No download or installation required.
 
 ## Features
 
